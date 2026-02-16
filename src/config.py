@@ -1,0 +1,1 @@
+DATA_PATH = "../input/mnist_train_folds.csv"
